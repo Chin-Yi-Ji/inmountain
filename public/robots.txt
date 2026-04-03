@@ -1,0 +1,17 @@
+User-agent: *
+Allow: /
+
+# AI crawlers - allow indexing for AI search engines
+User-agent: GPTBot
+Allow: /
+
+User-agent: Claude-Web
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: Googlebot
+Allow: /
+
+Sitemap: https://www.inmountain.com.tw/sitemap.xml
