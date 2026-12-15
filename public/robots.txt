@@ -14,4 +14,4 @@ Allow: /
 User-agent: Googlebot
 Allow: /
 
-Sitemap: https://www.inmountain.com.tw/sitemap.xml
+Sitemap: https://www.inmountain.tw/sitemap.xml

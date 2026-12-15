@@ -4,7 +4,7 @@ import './globals.css'
 
 const inter = Inter({ subsets: ['latin'], variable: '--font-inter' })
 
-const SITE_URL = 'https://www.inmountain.com.tw'
+const SITE_URL = 'https://www.inmountain.tw'
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),

@@ -1,6 +1,6 @@
 import { MetadataRoute } from 'next'
 
-const SITE_URL = 'https://www.inmountain.com.tw'
+const SITE_URL = 'https://www.inmountain.tw'
 
 export default function sitemap(): MetadataRoute.Sitemap {
   return [
